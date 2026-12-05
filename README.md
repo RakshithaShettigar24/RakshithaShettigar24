@@ -119,6 +119,7 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/)
 - 💻 GitHub: https://github.com/rakshi1724
 - 📧 Email: rakshithashettigar1724@gmail.com
+- 🧩 LeetCode: https://leetcode.com/u/rakshuedu24/
 
 ---
 

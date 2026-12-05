@@ -1,6 +1,6 @@
 # Hi, I'm Rakshitha Shettigar 👋
 
-### Software Engineer | C# | .NET Core | ASP.NET Core | Azure | React
+### Software Engineer | C# | .NET Core | ASP.NET MVC | Azure | React
 
 Software Engineer with **2+ years of experience** building, modernizing, and maintaining enterprise applications.
 

@@ -20,7 +20,7 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - ⚛️ Experience with React, JavaScript and Bootstrap.
 - 🏆 Recognized with a 50% salary hike during my first annual performance appraisal.
 - 🎓 BCA Graduate – University First Rank.
-- 📚 Currently pursuing MCA.
+- 📚 Currently pursuing online MCA at MAHE.
 
 ---
 
@@ -90,14 +90,6 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - Microsoft Azure cloud services
 - Docker and GitHub Actions
 - AI integration with .NET applications
-
----
-
-## 📊 My GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rakshi1724&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rakshi1724&layout=compact&theme=tokyonight)
 
 ---
 

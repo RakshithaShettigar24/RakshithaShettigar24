@@ -30,24 +30,21 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - C#, SQL, JavaScript, Python
 
 **Backend Development**
-- .NET Core, ASP.NET MVC, ASP.NET Core Web API
+- .NET Core, ASP.NET MVC, ASP.NET Core Web API, Unit Testing, Microservices
 - Entity Framework Core, LINQ
 - REST APIs, JWT Authentication
-- Hangfire, Background Processing
+- Hangfire, Background Job scheduling
 
 **Frontend Development**
 - React.js, HTML5, CSS3
 - JavaScript, jQuery, Bootstrap
 
 **Databases**
-- Microsoft SQL Server
-- PostgreSQL
+- Microsoft SQL Server, PostgreSQL
 
 **Cloud & DevOps**
-- Microsoft Azure
-- Azure App Services
-- CI/CD Pipelines
-- Docker Basics
+- Microsoft Azure, Azure App Services
+- Docker Basics, CI/CD Pipelines
 - Git, GitHub, SVN
 
 **Engineering Practices**
@@ -55,7 +52,6 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - SOLID Principles
 - Data Structures & Algorithms
 - Design Patterns
-- Unit Testing
 - Performance Optimization
 - Agile / Scrum
 
@@ -63,17 +59,7 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 
 ## 🚀 Featured Projects
 
-### 1. Student Placement Management System
-**Technologies:** Python, Django, PostgreSQL, HTML, CSS, JavaScript
-
-- Developed a student placement management portal.
-- Implemented separate admin and student dashboards.
-- Implemented role-based access and student application management.
-- Integrated PostgreSQL for data persistence.
-
-[View Repository](https://github.com/rakshi1724/StudentPlacementManagementSystem)
-
-### 2. Personal Portfolio Website
+### 1. Personal Portfolio Website
 **Technologies:** HTML, CSS, JavaScript
 
 - Developed a responsive personal portfolio.
@@ -81,7 +67,7 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 
 [Live Portfolio](https://rakshi1724.github.io/portfolio/)
 
-### 3. DSA Using C# 
+### 2. DSA Using C# 
 **Technologies:** C#
 
 - Practicing data structures and algorithms.
@@ -89,6 +75,8 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - Documenting approaches, complexity analysis and optimized solutions.
 
 [View Repository](https://github.com/rakshi1724/DSA-Using-CSharp)
+
+[View More](https://github.com/rakshi1724)
 
 ---
 

@@ -94,8 +94,8 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 
 ---
 ## 🤝 Let's Connect
--📧 Email: rakshithashettigar1724@gmail.com
--📞 Phone: +91 7337698417
+- 📧 Email: rakshithashettigar1724@gmail.com
+- 📞 Phone: +91 7337698417
 
 ---
 ⭐ *Always learning, building, and improving as a software engineer.*

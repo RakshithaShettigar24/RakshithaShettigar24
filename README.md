@@ -65,7 +65,7 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - Developed a responsive personal portfolio.
 - Showcases professional experience, technical skills and projects.
 
-[Live Portfolio](https://rakshi1724.github.io/portfolio/)
+[Live Portfolio](https://rakshithashettigar24.github.io/portfolio/)
 
 ### 2. DSA Using C# 
 **Technologies:** C#
@@ -74,9 +74,9 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - Solving problems involving arrays, strings, hash maps, trees and graphs.
 - Documenting approaches, complexity analysis and optimized solutions.
 
-[View Repository](https://github.com/rakshi1724/DSA-Using-CSharp)
+[View Repository](https://github.com/rakshithashettigar24/DSA-Using-CSharp)
 
-[View More](https://github.com/rakshi1724)
+[View More](https://github.com/rakshithashettigar24)
 
 ---
 
@@ -95,11 +95,11 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 
 ## 🤝 Let's Connect
 
-- 🌐 Portfolio: https://rakshi1724.github.io/portfolio/
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/)
-- 💻 GitHub: https://github.com/rakshi1724
+- 🌐 Portfolio: https://rakshithashettigar24.github.io/portfolio/
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/rakshitha-shettigar1724)
+- 💻 GitHub: https://github.com/rakshithashettigar24
 - 📧 Email: rakshithashettigar1724@gmail.com
-- 🧩 LeetCode: https://leetcode.com/u/rakshuedu24/
+- 🧩 LeetCode: https://leetcode.com/u/rakshithashettigar24/
 
 ---
 

@@ -95,8 +95,8 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 
 ## 🤝 Let's Connect
 
-- [🌐Portfolio](https://rakshithashettigar24.github.io/portfolio) | [💼LinkedIn](https://www.linkedin.com/in/rakshitha-shettigar1724) | [🧩LeetCode](https://leetcode.com/u/rakshithashettigar24) | [💻GitHub](https://github.com/rakshithashettigar24)
-| [📧Email(rakshithashettigar1724@gmail.com)
+- [🌐 Portfolio](https://rakshithashettigar24.github.io/portfolio) | [💼 LinkedIn](https://www.linkedin.com/in/rakshitha-shettigar1724) | [🧩 LeetCode](https://leetcode.com/u/rakshithashettigar24) | [💻 GitHub](https://github.com/rakshithashettigar24)
+| [📧 Email](rakshithashettigar1724@gmail.com)
 
 ---
 

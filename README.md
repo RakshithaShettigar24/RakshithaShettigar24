@@ -1,6 +1,6 @@
 # Hi, I'm Rakshitha Shettigar 👋
 
-### Software Engineer | C# | .NET Core | ASP.NET MVC | Azure | React
+### Software Engineer | C# | .NET Core | ASP.NET MVC | Azure | React | Rest APIs
 
 Software Engineer with **2+ years of experience** building, modernizing, and maintaining enterprise applications.
 
@@ -9,7 +9,6 @@ I specialize in C#/.NET development, RESTful APIs, legacy application modernizat
 Currently focused on strengthening my expertise in **scalable backend systems, cloud engineering, software architecture, and problem-solving with C#**.
 
 ---
-
 ## 👩‍💻 About Me
 
 - 💼 Software Developer with 2+ years of professional experience.
@@ -23,7 +22,6 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - 📚 Currently pursuing online MCA at MAHE.
 
 ---
-
 ## 🛠️ Technical Skills
 
 **Languages**
@@ -56,7 +54,6 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - Agile / Scrum
 
 ---
-
 ## 🚀 Featured Projects
 
 ### 1. Personal Portfolio Website
@@ -79,8 +76,7 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 [View More](https://github.com/rakshithashettigar24)
 
 ---
-
-## 🎯 Currently Learning & Improving
+## 🎯 Experienced In
 
 - Advanced C# and .NET internals
 - ASP.NET Core Web API and Clean Architecture
@@ -92,12 +88,10 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - AI integration with .NET applications
 
 ---
-
 ## 🤝 Let's Connect
 
-- [🌐 Portfolio](https://rakshithashettigar24.github.io/portfolio) | [💼 LinkedIn](https://www.linkedin.com/in/rakshitha-shettigar1724) | [🧩 LeetCode](https://leetcode.com/u/rakshithashettigar24) | [💻 GitHub](https://github.com/rakshithashettigar24)
+[🌐 Portfolio](https://rakshithashettigar24.github.io/portfolio) | [💼 LinkedIn](https://www.linkedin.com/in/rakshitha-shettigar1724) | [🧩 LeetCode](https://leetcode.com/u/rakshithashettigar24) | [💻 GitHub](https://github.com/rakshithashettigar24)
 | [📧 Email](rakshithashettigar1724@gmail.com)
 
 ---
-
 ⭐ *Always learning, building, and improving as a software engineer.*

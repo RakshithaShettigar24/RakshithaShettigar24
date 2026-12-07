@@ -88,10 +88,14 @@ Currently focused on strengthening my expertise in **scalable backend systems, c
 - AI integration with .NET applications
 
 ---
-## 🤝 Let's Connect
+## 👁️ Visit my portfolio websites
 
 [🌐 Portfolio](https://rakshithashettigar24.github.io/portfolio) | [💼 LinkedIn](https://www.linkedin.com/in/rakshitha-shettigar1724) | [🧩 LeetCode](https://leetcode.com/u/rakshithashettigar24) | [💻 GitHub](https://github.com/rakshithashettigar24)
-| [📧 Email](rakshithashettigar1724@gmail.com)
+
+---
+## 🤝 Let's Connect
+-📧 Email: rakshithashettigar1724@gmail.com
+-📞 Phone: +91 7337698417
 
 ---
 ⭐ *Always learning, building, and improving as a software engineer.*
